@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "phonemod",
+  "version": "${version}",
+  "name": "Phone Mod",
+  "description": "In-game phone for messages, photos and optional game view sharing with a compatible server plugin.",
+  "authors": ["PhoneMod contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.phonemod.client.PhoneModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
